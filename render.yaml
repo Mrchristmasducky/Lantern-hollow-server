@@ -1,0 +1,9 @@
+# One-click deploy blueprint for Render.com (optional - you can also set these in the dashboard)
+services:
+  - type: web
+    name: lantern-hollow-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
